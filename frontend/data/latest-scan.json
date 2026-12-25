@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T19:42:46.108609+00:00",
+  "timestamp": "2026-12-25T19:29:38.930782+00:00",
   "regime": {
     "regime": "CHOPPY",
     "bull_count": 7,
@@ -142,7 +142,7 @@
       "risk_per_share": 27.42,
       "position_size": 0,
       "support": 245.56,
-      "resistance": 275.58,
+      "resistance": 275.6,
       "conviction_score": 60.0
     },
     {
@@ -386,7 +386,7 @@
       "ema21": 429.81,
       "ema50": 418.48,
       "rsi": 66.6,
-      "vol_ratio": 0.91,
+      "vol_ratio": 0.92,
       "change_1d": 1.51,
       "change_5d": 5.61,
       "change_20d": 5.42,
@@ -406,7 +406,7 @@
       "risk_per_share": 32.79,
       "position_size": 0,
       "support": 412.56,
-      "resistance": 447.5,
+      "resistance": 447.54,
       "conviction_score": 50.0
     },
     {
